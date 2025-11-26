@@ -1,0 +1,23 @@
+{
+  "name": "geoip",
+  "version": "1.0.0",
+  "description": "",
+  "main": "geoip-services.js",
+  "scripts": {
+    "test": "node ./test.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [],
+  "author": "Karl Swedberg <kswedberg@gmail.com> (https://karlswedberg.com/)",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "eslint": "^9.39.1",
+    "eslint-config-kswedberg": "^7.2.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "public-ip": "^8.0.0"
+  }
+}
